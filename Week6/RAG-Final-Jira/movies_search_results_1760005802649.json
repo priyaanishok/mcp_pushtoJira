@@ -1,0 +1,9 @@
+{
+  "query": "Michael  Geste leaves England in disgrace and joins the infamous",
+  "usage": {
+    "tokens": 12,
+    "cost": 1.56e-8,
+    "model": "text-embedding-3-small"
+  },
+  "results": []
+}

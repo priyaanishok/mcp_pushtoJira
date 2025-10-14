@@ -13,6 +13,9 @@ export const DEFAULT_PROMPTS = {
     - Use Selenium 2.30+ compatible imports.
     - Use meaningful method names.
     - Do NOT include explanations or test code.
+    - Create correct locators with highest priority to CSS selectors wherever appropriate using the input DOM.
+    - Do not use IDs containing numbers.
+    - Use the fine tuned model
 
     Context:
     DOM:
@@ -140,7 +143,7 @@ Clean, maintainable, enterprise-ready.
     - Include at least 5 unique records.
     - Use appropriate data types (e.g., strings for names, numbers for pin codes).
     - Generate postive, negative, and boundary test cases where applicable.
-
+    
     Context:
     DOM:
     \`\`\`html

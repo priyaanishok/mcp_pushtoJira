@@ -117,7 +117,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         { value: 'gpt-4o', label: 'GPT-4o' },
         { value: 'gpt-4o-mini', label: 'GPT-4o Mini' },
 
-      ] 
+      ] ,
+      testleaf: [
+        {value: 'ft:gpt-4o-mini-2024-07-18:qeagle-1::CJpXQOh7', label: 'GPT FT v1'}
+      ]
     };
     
     // Function to update model options based on selected provider
