@@ -20,3 +20,22 @@ export interface GenerateResponse {
   promptTokens: number
   completionTokens: number
 }
+
+export interface JiraTicket {
+  key: string
+  summary: string
+  description: string
+  acceptanceCriteria?: string
+  status: string
+  type: string
+}
+
+export interface JiraTicketResponse {
+  success: boolean
+  ticket: JiraTicket
+}
+
+export interface JiraTicketsListResponse {
+  success: boolean
+  tickets: string[]
+}

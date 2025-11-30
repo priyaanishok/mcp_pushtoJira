@@ -1,0 +1,16 @@
+{
+  "name": "jira-push-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for pushing test cases to Jira as CSV attachments",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.23.0",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.1",
+    "node-fetch": "^3.3.2"
+  }
+}
